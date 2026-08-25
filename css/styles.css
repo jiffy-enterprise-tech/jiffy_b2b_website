@@ -328,6 +328,10 @@ ul {
     0px 42px 12px 0px #00000000;
 }
 
+.logistics-card--uniform {
+  background-color: var(--gold);
+}
+
 .logistics-card__icon {
   display: flex;
   align-items: center;
@@ -338,6 +342,18 @@ ul {
   border: 1px solid rgba(0, 51, 102, 0.2);
   background: var(--navy);
   color: var(--gold);
+  overflow: hidden;
+}
+
+.logistics-card__icon--media {
+  border: none;
+  border-radius: 0 0 0.375rem 0.375rem;
+}
+
+.logistics-card__icon--media img {
+  width: 1.25rem;
+  height: 1.25rem;
+  object-fit: contain;
 }
 
 .logistics-card[style*="--card-bg"] .logistics-card__icon {
@@ -933,6 +949,8 @@ ul {
   .logistics-card { padding: 1.5rem; gap: 1rem; border-radius: 1rem; }
   .logistics-card__icon { width: 2.75rem; height: 2.75rem; }
   .logistics-card__icon svg { width: 1.25rem; height: 1.25rem; }
+  .logistics-card__icon--media { border-radius: 0 0 0.5rem 0.5rem; }
+  .logistics-card__icon--media img { width: 1.75rem; height: 1.75rem; }
   .logistics-card h3 { font-size: 1.25rem; }
   .logistics-card p { font-size: 0.75rem; }
   .dms-hero__content { padding: 4rem 3rem 7rem; }
