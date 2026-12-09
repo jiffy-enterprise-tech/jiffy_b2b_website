@@ -753,8 +753,9 @@ ul {
   display: none;
   align-items: center;
   justify-content: center;
-  width: 1.75rem;
-  height: 1.75rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  padding: .2rem;
   border-radius: 9999px;
   background: var(--gold);
 }
@@ -828,6 +829,7 @@ ul {
 .legal-page .faq-accordion-icon .icon-close svg {
   width: 1.5rem;
   height: 1.5rem;
+  padding: .1rem;
 }
 
 .legal-page .faq-accordion-content__inner {
