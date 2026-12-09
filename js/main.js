@@ -40,7 +40,7 @@
     });
   });
 
-  const faqItems = document.querySelectorAll(".faq-accordion-item");
+  const faqItems = document.querySelectorAll("#faqs .faq-accordion-item");
 
   faqItems.forEach((item) => {
     const trigger = item.querySelector(".faq-accordion-trigger");
